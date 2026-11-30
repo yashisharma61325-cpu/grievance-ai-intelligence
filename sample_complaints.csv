@@ -1,0 +1,11 @@
+id,district,department,category,location,description,status,date
+1,Bhopal,Water Supply,Water,Ward 12,No water supply for three days in Ward 12,Open,2026-11-20
+2,Bhopal,Water Supply,Water,Ward 12,Water has not come for three days in Ward 12,Reopened,2026-11-22
+3,Indore,Roads,Road,Vijay Nagar,Large pothole near the main market,Open,2026-11-21
+4,Indore,Roads,Road,Vijay Nagar,Road pothole has not been repaired near market,Reopened,2026-11-24
+5,Jabalpur,Sanitation,Garbage,Civil Lines,Garbage not collected from street for one week,Open,2026-11-23
+6,Bhopal,Electricity,Electricity,Arera Colony,Frequent power cuts in the evening,Resolved,2026-11-18
+7,Ujjain,Sanitation,Garbage,Freeganj,Garbage collection vehicle does not visit regularly,Open,2026-11-25
+8,Indore,Water Supply,Water,Palasia,Dirty water coming from taps,Open,2026-11-26
+9,Bhopal,Roads,Road,MP Nagar,Street light is not working near bus stop,Open,2026-11-26
+10,Jabalpur,Water Supply,Water,Adhartal,Low water pressure every morning,Resolved,2026-11-19
